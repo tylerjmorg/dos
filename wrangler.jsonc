@@ -1,0 +1,37 @@
+{
+  "name": "dos",
+  "main": "./dist/worker/index.js",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist/client/",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+  "preview_urls": true,
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "dos.tylermorgan.org",
+      "custom_domain": true,
+    },
+  ],
+  "observability": {
+    "enabled": false,
+    "head_sampling_rate": 1,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true,
+    },
+    "traces": {
+      "enabled": true,
+      "persist": true,
+      "head_sampling_rate": 1,
+    },
+  },
+  "placement": {
+    "mode": "smart",
+  },
+}

@@ -1,5 +1,5 @@
 {
-  "liveServer.settings.root": "/src",
+  "liveServer.settings.root": "/dist/client",
   "liveServer.settings.port": 5500,
   "liveServer.settings.wait": 100
 }
